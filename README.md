@@ -135,7 +135,7 @@ php tests/run.php               # alle Tests (eigener Runner, keine Abhängigkei
 
 - Architektur und Entwurfsentscheide: [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md)
 - Beiträge, Fehlermeldungen und Ideen sind willkommen – siehe [CONTRIBUTING.md](CONTRIBUTING.md). Sicherheitsprobleme bitte vertraulich melden: [SECURITY.md](SECURITY.md).
-- Die Tests laufen auf PHP 8.1 bis 8.4 (GitHub Actions). Integrationstests brauchen eine leere Test-Datenbank, deren Name «test» enthält – sie wird bei jedem Lauf geleert.
+- Die Tests laufen auf PHP 8.1 bis 8.5 (GitHub Actions). Integrationstests brauchen eine leere Test-Datenbank, deren Name «test» enthält – sie wird bei jedem Lauf geleert.
 
 ## Bekannte Einschränkungen
 

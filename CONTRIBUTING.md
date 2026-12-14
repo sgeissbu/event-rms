@@ -17,7 +17,7 @@ Architektur und Entwurfsentscheide: [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md).
 
 ## Grundsätze (bitte beibehalten)
 - **Einfach für Vereine:** Installation per FTP und Browser, kein Composer, kein Build-Schritt, keine CDNs.
-- **PHP ≥ 8.1:** keine Sprachmerkmale oder Funktionen, die erst später kommen (die CI prüft 8.1 bis 8.4).
+- **PHP ≥ 8.1:** keine Sprachmerkmale oder Funktionen, die erst später kommen (die CI prüft 8.1 bis 8.5).
 - **Logik in `src/Domain` ohne Datenbankzugriff** und mit Tests. Neue Regeln brauchen einen Test, der ohne die Änderung fehlschlägt.
 - **Sicherheit und Datenschutz zuerst:** Prepared Statements, Ausgabe über `e()`/`js()`, CSRF-Token auf jedem POST, keine Personendaten in Logs oder URLs.
 - **Lesbarkeit bei beliebigen Vereinsfarben:** Farben nie blind verwenden – Schrift gegen alle Flächen prüfen (siehe `Theme.php` und `ThemeContrastTest`).
