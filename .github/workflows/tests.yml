@@ -34,7 +34,7 @@ jobs:
       DB_PASS: root
       TEST_DB_NAME: event_rms_ci_test
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: shivammathur/setup-php@v2
         with:

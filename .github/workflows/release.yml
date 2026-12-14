@@ -13,7 +13,7 @@ jobs:
   zip:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: ZIP erstellen
         run: git archive --format=zip --prefix=event-rms/ -o "event-rms-${{ github.event.release.tag_name }}.zip" "${{ github.event.release.tag_name }}"
       - name: ZIP an das Release anhängen
